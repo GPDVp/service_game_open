@@ -1,0 +1,37 @@
+{
+  "name": "friend-system-server",
+  "version": "2.0.0",
+  "description": "سرور WebSocket پیشرفته برای سیستم دوستان بازی - آنلاین و چند نفره",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "websocket",
+    "game",
+    "multiplayer",
+    "friend-system",
+    "online",
+    "realtime"
+  ],
+  "author": "Game Developer",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/friend-system-server"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/friend-system-server/issues"
+  },
+  "homepage": "https://github.com/your-username/friend-system-server#readme"
+}
